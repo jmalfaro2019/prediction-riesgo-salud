@@ -1,0 +1,34 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+
+# ---------- Secrets / environment ----------
+.env
+.env.*
+
+# ---------- Large datasets & model tensors ----------
+# The pre-processed tensors (~800 MB each) exceed GitHub's 100 MB file limit.
+# They must be provided locally (see README); they are not versioned.
+NSCLC-Radiomics/tensors/
+*.pt
+*.pth
+*.safetensors
+*.nii
+*.nii.gz
+
+# Radiomics extraction temporary files
+radiomics_ct.nii
+radiomics_mask.nii
+
+# ---------- OS / editors ----------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+# Normalize line endings
+* text=auto
+
+# Notebooks and data files keep LF line endings everywhere
+*.ipynb text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Binary assets
+*.pt binary
+*.pth binary
+*.safetensors binary
+*.nii binary
+*.nii.gz binary

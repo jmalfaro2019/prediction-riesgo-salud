@@ -1,0 +1,25 @@
+# Core scientific stack
+numpy
+pandas
+matplotlib
+
+# Survival analysis
+lifelines>=0.27
+scikit-learn
+
+# Deep learning
+torch>=2.0
+torchvision>=0.15
+monai>=1.3
+safetensors>=0.4
+
+# Notebook environment
+jupyterlab
+ipywidgets
+tqdm
+
+# Medical imaging
+SimpleITK
+
+# Optional: radiomics feature extraction section only
+# pyradiomics
