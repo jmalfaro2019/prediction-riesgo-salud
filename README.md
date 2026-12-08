@@ -18,12 +18,32 @@ dataset from The Cancer Imaging Archive (TCIA).
 ## Data not included in this repository
 
 The pre-processed `.pt` files (safetensors format, one tensor per patient) are ~800 MB
-each and are therefore excluded via `.gitignore`. Place them at:
+each and are therefore excluded via `.gitignore`.
+
+They are shared as a single `tensors.zip` archive on Google Drive:
+
+<https://drive.google.com/drive/folders/1MaTJhjT8jpfeqdKQeeiqP7tZ2n2Jc982>
+
+**The first cells of `tutorial.ipynb` download and extract them automatically** with
+[`gdown`](https://github.com/wkentaro/gdown) into:
 
 ```
 NSCLC-Radiomics/tensors/axial/nsclcradiomics.pt       # shape (2, H, W)
 NSCLC-Radiomics/tensors/slicesGTV/nsclcradiomics.pt   # shape (2, D, H, W)
 ```
+
+Or manually:
+
+```bash
+pip install gdown
+gdown https://drive.google.com/uc?id=12PhNDBFghgiUk-YguDSIi8sw5MzqBXa8 -O tensors.zip
+unzip tensors.zip -d NSCLC-Radiomics/   # creates NSCLC-Radiomics/tensors/...
+```
+
+> **Note:** the shared archive currently only contains `tensors/axial/`. The 3D tensors
+> (`tensors/slicesGTV/`, used by the *Deep Learning → 3D* section) are **missing** and must be
+> obtained separately.
+
 
 ## Setup
 
@@ -42,6 +62,7 @@ jupyter lab tutorial.ipynb
 
 ## Notebook outline
 
+0. **Data** — download and extract the pre-processed tensors from Google Drive.
 1. **Survival data** — Kaplan-Meier estimation of the cohort.
 2. **Clinical variables** — descriptive statistics, missing values.
 3. **CT volumes** — 2D axial slices and 3D volumes visualization.

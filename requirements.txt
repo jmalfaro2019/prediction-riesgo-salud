@@ -18,6 +18,9 @@ jupyterlab
 ipywidgets
 tqdm
 
+# Data download (tensors from Google Drive, see tutorial.ipynb first cell)
+gdown>=5.0
+
 # Medical imaging
 SimpleITK
 

@@ -27,6 +27,9 @@ NSCLC-Radiomics/tensors/
 radiomics_ct.nii
 radiomics_mask.nii
 
+# ---------- Archives ----------
+*.zip
+
 # ---------- OS / editors ----------
 .DS_Store
 Thumbs.db
